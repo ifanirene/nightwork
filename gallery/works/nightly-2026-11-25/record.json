@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-11-25",
+  "id": "nightly-2026-11-25",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "a2a47a4c586cfdc72f6de9b6c7da988057bf641654eb2f83588cb41ee5e2d289",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Todorov-Völgyi et al., Nature Neuroscience (2026; online 15 December 2025)",
+        "url": "https://doi.org/10.1038/s41593-025-02136-5"
+      }
+    ],
+    "summary": "A rooftop mender gathers a loose piece of sky into her lap. Todorov-Völgyi and colleagues found that deleting Foxf2 in adult mouse endothelial cells impaired the blood–brain barrier and blood-flow responses. Activating the downstream Tie2 pathway rescued measured defects, linking ongoing gene regulation to the maintenance of vascular function."
+  },
+  "schema_version": 1,
+  "title": "The Sky Needs Mending · 缝补天空"
+}
