@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-11-26",
+  "id": "nightly-2026-11-26",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "8393bb679efc2afc4b740ad4ae94ad3ede681c0611c3d0e0e9413681a5271eae",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Li et al., Cell (2025), online 30 April 2025",
+        "url": "https://doi.org/10.1016/j.cell.2025.04.008"
+      }
+    ],
+    "summary": "A white hare crosses an empty blue court beneath a garden flowering along the wall’s rim. In larval zebrafish, Li and colleagues found that neural activity influences meningeal lymphatic endothelial-cell development through Vegfc supplied by a specialized glial population. Cooperation with surface fibroblasts helps confine growth to the brain’s surface: where a signal becomes active matters as well as where it is made."
+  },
+  "schema_version": 1,
+  "title": "The Garden on the Rim · 边沿的花园"
+}
