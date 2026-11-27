@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-11-27",
+  "id": "nightly-2026-11-27",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "7841d747b5109279b85558b2b5d7e588ce1add5e70a0a90637c88f64c999967d",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Watson et al., Cell (2026), online 10 June 2026",
+        "url": "https://doi.org/10.1016/j.cell.2026.05.022"
+      }
+    ],
+    "summary": "A weathered stone lantern keeps its light as paper lanterns recede into the morning mist. Watson and colleagues found that mouse choroid-plexus epithelial cells retain a non-inflammatory senescence-associated state into adulthood, while related states in developing vascular and immune cells are transient. Removing p21-positive cells during embryonic development disrupted brain-barrier formation, inviting a closer look at what a persistent cell state actually does."
+  },
+  "schema_version": 1,
+  "title": "A Light Kept for Morning · 为清晨留灯"
+}
