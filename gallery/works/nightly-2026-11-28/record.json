@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-11-28",
+  "id": "nightly-2026-11-28",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "1b6bc5ae911bc91798beb66fb70a869f5feb13c50a9ca3f899823840e1f47087",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Malescot et al., Science (20 August 2026)",
+        "url": "https://doi.org/10.1126/science.aeb5077"
+      }
+    ],
+    "summary": "An empty theatre holds several winds, each moving a different curtain. Malescot and colleagues found that different sensory inputs recruit distinct shallow and deep arteriole responses in mice. Vascular network architecture helps shape where cortical blood flow goes, so local neural activity alone does not predict the flow response."
+  },
+  "schema_version": 1,
+  "title": "The Theatre of Different Winds · 风各有声"
+}
