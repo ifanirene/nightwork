@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-11-28",
+  "id": "manual-2026-11-28-replacement",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "d9457bd641701de3971fbcc43835746e2bd6db898ad334bff7fdbac07c2a0817",
+    "width": 1672
+  },
+  "kind": "manual",
+  "research": {
+    "sources": [
+      {
+        "label": "Brioschi et al., Cell (online 14 August 2026)",
+        "url": "https://doi.org/10.1016/j.cell.2026.07.043"
+      }
+    ],
+    "summary": "A tiny gardener tends a pear large enough to hold a garden. Brioschi and colleagues identified a cMAF-dependent program in brain perivascular macrophages that includes IGF1 production. In mice, deleting Igf1 in brain macrophages impaired arterial dilation and blood-flow responses to elevated carbon dioxide, revealing an active supporting role for these vascular neighbors."
+  },
+  "schema_version": 1,
+  "title": "The Small Hours of Care · 微小的照料"
+}
