@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-12-06",
+  "id": "nightly-2026-12-06",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "e74e33be478c91470d27b297b3b31f54a3b62fca16db2f07494ce1552ee8c9f4",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Zhu et al., Neuron (online 30 March 2026; published research)",
+        "url": "https://doi.org/10.1016/j.neuron.2026.02.033"
+      }
+    ],
+    "summary": "A wire walker carries an enormous feather above a tiny metal sea. The work draws on a mouse study of the choroid plexus: both deleting and overexpressing the mechanically activated channel Piezo1 disrupted ciliary maintenance and cerebrospinal fluid homeostasis. A small scene of balance, with room for an unexpected breeze."
+  },
+  "schema_version": 1,
+  "title": "The Art of Almost · 将稳未稳"
+}
