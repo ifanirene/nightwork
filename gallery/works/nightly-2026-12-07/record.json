@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-12-07",
+  "id": "nightly-2026-12-07",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "a0764b76b9808d02852fdf2e9c4f501214fbf6b623f87a6f84d256fa93f56eb4",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Mader et al., Nature — published online 14 October 2026",
+        "url": "https://doi.org/10.1038/s41586-026-11112-3"
+      }
+    ],
+    "summary": "An empty ladder rests while a child cycles into a wide courtyard. Inspired by research distinguishing the requirements for forming and maintaining brain myeloid cells: in the tested mouse models, Elp1 was required for their generation but not for measured maintenance."
+  },
+  "schema_version": 1,
+  "title": "When the Ladder Rests · 梯子歇下的时候"
+}
