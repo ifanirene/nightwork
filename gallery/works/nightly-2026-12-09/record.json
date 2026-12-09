@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-12-09",
+  "id": "nightly-2026-12-09",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "802859fc75755aa4090798be16a58d1d00641d64a13cf24e6802f52a09cf77f0",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Jin et al., Nature — published 4 June 2025",
+        "url": "https://doi.org/10.1038/s41586-025-09052-5"
+      }
+    ],
+    "summary": "A sleeping cat, a lifted curtain and a few seeds leaving through an open window. Inspired by research showing that controlled mechanical stimulation of superficial cervical lymphatic pathways increased cerebrospinal-fluid tracer drainage in aged mice. An image of an overlooked exit and gentle release."
+  },
+  "schema_version": 1,
+  "title": "An Open Window at Dusk · 暮色中的开窗"
+}
