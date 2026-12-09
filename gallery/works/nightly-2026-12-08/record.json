@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-12-08",
+  "id": "nightly-2026-12-08",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "cc3913a8453929b83875627ffd53cd53af161bc2dbd9664aaa0b12c1857d110d",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Tian et al., bioRxiv preprint — revised record 1 November 2026; first posted May 2025",
+        "url": "https://doi.org/10.1101/2025.05.02.651303"
+      }
+    ],
+    "summary": "An old carousel lights up inside a room too small to contain it. Inspired by a preprint reporting that an EBF1-associated endothelial program helps shape embryonic pulmonary arteries, but its reactivation and persistence after adult vascular injury contribute to pathological remodeling in animal models."
+  },
+  "schema_version": 1,
+  "title": "The Fair Returns Indoors · 游乐场回到屋里"
+}
