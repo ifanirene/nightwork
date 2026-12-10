@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-12-10",
+  "id": "nightly-2026-12-10",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "db986df47de967d7842fde0d59b4d76f257663df6f5f5c11467acad4affebed2",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Condrau et al., Neuron — published online 11 May 2026",
+        "url": "https://doi.org/10.1016/j.neuron.2026.04.020"
+      }
+    ],
+    "summary": "A garden ensemble keeps playing around an empty chair. Inspired by mouse research showing that neighboring endothelial cells extend after the loss of a single cell, restoring capillary continuity and blood flow. A cut-paper scene of absence, adaptation and a performance finding its own shape."
+  },
+  "schema_version": 1,
+  "title": "The Music Finds a Way · 乐声自有去处"
+}
