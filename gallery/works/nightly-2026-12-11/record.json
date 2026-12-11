@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-12-11",
+  "id": "nightly-2026-12-11",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "5859f833ecddf4f1a97b85456012ff5e092f5afa7d6935bf687968adc61d3343",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Sabata et al., Nature — published 25 November 2026",
+        "url": "https://doi.org/10.1038/s41586-026-11318-5"
+      }
+    ],
+    "summary": "An unfinished clay bowl unfurls beside a settled cobalt pitcher. Inspired by mouse retinal research showing that the effects of a PIK3CA mutation depend on endothelial differentiation state: arterial precursors and more mature arterial cells respond differently. An imagined studio moment before a form has settled."
+  },
+  "schema_version": 1,
+  "title": "A Form Still Listening · 尚在倾听的形"
+}
