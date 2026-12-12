@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-12-12",
+  "id": "nightly-2026-12-12",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "ce5f1719eab703f745a887a83f9cb2f6ede975e4c924d1dad3c8b21773066018",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Chai et al., Nature — published 28 January 2026",
+        "url": "https://doi.org/10.1038/s41586-025-10052-8"
+      }
+    ],
+    "summary": "Luminous silk approaches dense wool, leaving a narrow interval of linen. Chai and colleagues found that cell-surface RNA–protein complexes associated with heparan sulfate restrain VEGF-A165 signalling in endothelial-cell experiments. Surface composition can shape how a cell receives a growth factor."
+  },
+  "schema_version": 1,
+  "title": "The Soft Interval · 柔软的间隙"
+}
