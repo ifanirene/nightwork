@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-12-13",
+  "id": "nightly-2026-12-13",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "cbe0abbc0556b3373684f77a8d78ca634136460ce122ba5d1adb1a50f13855c7",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Schuldt et al., Cell — published online 24 September 2026",
+        "url": "https://doi.org/10.1016/j.cell.2026.08.058"
+      }
+    ],
+    "summary": "A seaside staircase turns toward the heart of a rose-colored shell, leaving a small visitor at its foot. Schuldt and colleagues linked APOE4 to a shift from pericyte-like support toward fibrotic myofibroblast states in human-cell and mouse models. Mural-cell fibronectin contributed to vascular amyloid accumulation in their cultured brain-tissue model."
+  },
+  "schema_version": 1,
+  "title": "The Stair That Curled Inward · 向内卷的楼梯"
+}
