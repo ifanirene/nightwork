@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-12-14",
+  "id": "nightly-2026-12-14",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "51ef154e7102a0cb6434b6f6e7f39e55431f1e8f0ee36fe1da0307e546571bfb",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Song et al., Journal of Clinical Investigation — published 1 October 2025",
+        "url": "https://doi.org/10.1172/JCI191867"
+      }
+    ],
+    "summary": "Flamingos crowd the salt rim of a lagoon. Their shadows reach far into the empty green. Song and colleagues found that triglyceride-rich lipoproteins gather along the inner surface of mouse choroid plexus capillaries. In mice lacking GPIHBP1, the researchers saw neither lipoprotein lipase inside these capillaries nor the usual gathering of particles along the wall."
+  },
+  "schema_version": 1,
+  "title": "Where the Flock Pauses · 鸟群停驻的地方"
+}
