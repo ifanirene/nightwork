@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-12-15",
+  "id": "nightly-2026-12-15",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "95ff463a5e8401b9fea0d96e569549fcf95b67e64601fabed2eda9e04942c553",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Stamenkovic et al., Nature Neuroscience — published online 12 August 2025",
+        "url": "https://doi.org/10.1038/s41593-025-02023-z"
+      }
+    ],
+    "summary": "Footsteps cross the glass overhead. The snow on the platform holds no tracks. Stamenkovic and colleagues found that in aged mice, capillaries draining into deep branches of principal cortical venules were narrower and less numerous. Reduced blood flow there coincided with glial changes and myelin loss. In adult mice, experimentally reducing blood flow produced a similar glial response in deep tissue while sparing the upper layer examined."
+  },
+  "schema_version": 1,
+  "title": "Snow Beneath the Street · 街下的雪"
+}
