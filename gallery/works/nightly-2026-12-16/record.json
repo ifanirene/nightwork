@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-12-16",
+  "id": "nightly-2026-12-16",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "066edb49d1e1c53dd17d48b780429a361ded279bbe22b88ec36c4c8d14c4bc99",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Das et al., Nature — published online 25 May 2022",
+        "url": "https://doi.org/10.1038/s41586-022-04766-2"
+      }
+    ],
+    "summary": "A sweep of red begins as a fold in a skirt and ends as a poppy petal. Das and colleagues traced the origins of blood vessels in the zebrafish anal fin. They found that cells lining lymphatic vessels became blood vessel lining cells as the fin developed. The same transformation occurred when the adult fin grew back after injury."
+  },
+  "schema_version": 1,
+  "title": "In the Turn · 回旋之间"
+}
