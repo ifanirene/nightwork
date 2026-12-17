@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-12-17",
+  "id": "nightly-2026-12-17",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "c4e11e40b09c23bb3b33ef440735f97d99a69c5622a7672db1fa78d88405bd79",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Prabhudesai et al., Life Science Alliance — published online 5 January 2026",
+        "url": "https://doi.org/10.26508/lsa.202503460"
+      }
+    ],
+    "summary": "A drop hangs from a leaf. Beneath it, one of three white bats is awake. Prabhudesai and colleagues counted primary cilia on the cells lining brain blood vessels. In the mouse cortex, more than twice as many faced the surrounding tissue as faced the bloodstream. In the two zebrafish vessels they examined, the counts were roughly equal."
+  },
+  "schema_version": 1,
+  "title": "Before the Drop Falls · 雨滴未落"
+}
