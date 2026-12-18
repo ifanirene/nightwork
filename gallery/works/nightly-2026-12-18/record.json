@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-12-18",
+  "id": "nightly-2026-12-18",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "3c72a8c1ead763d1381571dea521bbe2fb7b7342e26afcca0fd85269410c0ac2",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Anbazhakan et al., Nature Cardiovascular Research — published 12 August 2022",
+        "url": "https://doi.org/10.1038/s44161-022-00114-9"
+      }
+    ],
+    "summary": "One blue sheet fills with wind while the little white cloths across the rooftops hang still. Anbazhakan and colleagues imaged mouse hearts and modeled blood flow after a coronary blockage. Newborn mice had more and wider collateral arteries. The model predicted better flow recovery in newborns and linked the difference in part to how pressure changes as the coronary arteries branch during growth."
+  },
+  "schema_version": 1,
+  "title": "Only One Rooftop Caught the Wind · 风只吹这一家"
+}
