@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-12-19",
+  "id": "nightly-2026-12-19",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "ca656c7efc0a0020ac292c51021567ade2a0c5c473fd66d5f229fba5148b5bc9",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Wong et al., Journal of Biological Chemistry — 13 May 2016 issue",
+        "url": "https://doi.org/10.1074/jbc.M116.721340"
+      }
+    ],
+    "summary": "A black cat watches the saucers inch out of alignment. The image began with the disordered membrane discs in rod photoreceptors that Wong and colleagues saw in mice lacking Mfsd2a throughout the body. Those mice had less of the fatty acid DHA in their eyes. Mice lacking Mfsd2a only in the cells lining blood vessels retained normal eye DHA levels."
+  },
+  "schema_version": 1,
+  "title": "After Closing · 打烊以后"
+}
