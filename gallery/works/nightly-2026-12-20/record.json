@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-12-20",
+  "id": "nightly-2026-12-20",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "270cb21afa3ffdffd41ee9b6a92bab4535f6e5581e16aa9717835514fa3b1e2c",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Berthiaume et al., Nature Communications — published 7 October 2022",
+        "url": "https://doi.org/10.1038/s41467-022-33464-w"
+      }
+    ],
+    "summary": "A woman crosses a patch of sunlight between parasols. How long does a gap stay open? When Berthiaume and colleagues removed a few pericytes from brain capillaries in mice, neighboring pericytes extended their slender processes to cover exposed vessel walls. In older mice, this took longer and some capillaries stayed widened."
+  },
+  "schema_version": 1,
+  "title": "A Step in the Sun · 一步阳光"
+}
