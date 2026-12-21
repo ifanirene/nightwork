@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-12-21",
+  "id": "nightly-2026-12-21",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "331efd7bd1b8091a868dae1ce1b48046cd7cfd92994b74da22733d276fae7483",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Weaver et al., Science Signaling — published 1 December 2026",
+        "url": "https://doi.org/10.1126/scisignal.ady6615"
+      }
+    ],
+    "summary": "A fox slips out of sight with three golden burrs caught in its tail. In mice, Weaver and colleagues found that less injected CXCL4 reached brain tissue when heparin interfered with its binding to sugar chains. Catching hold of sugars lining brain vessels may help this protein cross."
+  },
+  "schema_version": 1,
+  "title": "Three Stowaways · 偷搭一程"
+}
