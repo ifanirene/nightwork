@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-12-22",
+  "id": "nightly-2026-12-22",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "6e1c5c3d92a58f97fc75536ee9db5488472e631a9231bab313c039b8cd256518",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Payne et al., Cardiovascular Research — published online 8 June 2026",
+        "url": "https://doi.org/10.1093/cvr/cvag124"
+      }
+    ],
+    "summary": "Three balloons fill with morning light while the grass still holds their weight. In developing mouse hearts, Payne and colleagues mimicked low oxygen in the heart muscle. They saw little change in the initial steps by which endothelial cells acquire an arterial identity, yet mature coronary arteries formed later than usual."
+  },
+  "schema_version": 1,
+  "title": "Before Liftoff · 离地之前"
+}
