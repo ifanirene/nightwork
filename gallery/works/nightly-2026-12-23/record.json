@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-12-23",
+  "id": "nightly-2026-12-23",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "fcaee1f948b56905af69c1f1ca9df3d6c7a8d4a3a351f9aa5d8181affdee6e81",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Zhu et al., Science — published online 9 April 2026",
+        "url": "https://doi.org/10.1126/science.aea2100"
+      }
+    ],
+    "summary": "For a sleeping sea otter pup, an island rises and falls with each breath. Zhu and colleagues found that newborn mice needed two proteins, SLC7A1 and NOS3, to keep the blood–brain barrier intact. Adult mice could do without them for this function. A third protein, HYAL2, helped protect the barrier at both ages."
+  },
+  "schema_version": 1,
+  "title": "An Island That Breathes · 会呼吸的岛"
+}
