@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-12-24",
+  "id": "nightly-2026-12-24",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "cff0ac555fb34c52d78f5b241a7c9a6a729c4fd18c052ef3040779473410539f",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Arnold et al., Nature Communications — published 18 December 2026",
+        "url": "https://doi.org/10.1038/s41467-026-80580-y"
+      }
+    ],
+    "summary": "One beat sends a herd of white horses racing out of the salt. In developing zebrafish, Arnold and colleagues found that when the atrium stopped contracting, cells lining it expressed venous markers even as blood kept flowing. When patches of heart muscle resumed beating, cells beside them regained a marker of the heart lining."
+  },
+  "schema_version": 1,
+  "title": "The Salt Gallop · 一鼓飞盐"
+}
