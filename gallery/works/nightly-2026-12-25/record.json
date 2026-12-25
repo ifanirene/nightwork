@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-12-25",
+  "id": "nightly-2026-12-25",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "237bab1275790b5a30641b807102a3bb1419837687f7c9daee1772ee366c234d",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Liu et al., PNAS — published online 1 June 2026",
+        "url": "https://doi.org/10.1073/pnas.2610646123"
+      }
+    ],
+    "summary": "A winding key fits perfectly into a lemon. In many tissues, a protein called GPIHBP1 holds the enzyme lipoprotein lipase on capillary cells. Liu and colleagues found the two proteins together on a different surface in the human brain, on cells that make myelin. Whether the enzyme helps supply these cells with fatty acids remains an open question."
+  },
+  "schema_version": 1,
+  "title": "The Windup Lemon · 发条柠檬"
+}
