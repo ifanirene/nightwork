@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-12-26",
+  "id": "nightly-2026-12-26",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "9d71f63bc94929af214704aa840a424daa37b7f5290f60d9678c9a9c3ea5f5e3",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Wang et al., Cardiovascular Research — 24 February 2026 issue",
+        "url": "https://doi.org/10.1093/cvr/cvaf264"
+      }
+    ],
+    "summary": "Two runners hold a festival fish aloft. Both have left the ground. In developing mice, Wang and colleagues found that deleting Ets1 in either the lining of the heart chambers or the lining of coronary vessels impaired growth of the dense outer muscle layer of the ventricles. The two linings appear to support that growth through different signals."
+  },
+  "schema_version": 1,
+  "title": "The Fish Takes Us Flying · 鱼带我们飞"
+}
