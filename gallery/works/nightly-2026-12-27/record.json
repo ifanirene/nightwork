@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-12-27",
+  "id": "nightly-2026-12-27",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "ecc8bdacada6921008ae9b68a1dc2f895e68cd6bc75a5e1c52cf9d21f84cea4b",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Du et al., Nature Neuroscience, online 21 January 2026",
+        "url": "https://doi.org/10.1038/s41593-025-02158-z"
+      }
+    ],
+    "summary": "Three ptarmigans rest on one slope. Snow has almost erased the paths they took. In the mouse choroid plexus, a tissue that produces cerebrospinal fluid, Du and colleagues traced three groups of macrophages to different waves of blood cell development. Each group occupies a distinct niche, and the groups differ in how much they depend on two survival signals, CSF1 and IL-34."
+  },
+  "schema_version": 1,
+  "title": "Three Ways Through Snow · 雪中来路"
+}
