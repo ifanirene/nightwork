@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-12-28",
+  "id": "nightly-2026-12-28",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "64efb8b949129d80a8d1623acfc75f9a7231633595c62ec36f2c803cbeee0049",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Hauglund et al., Cell, online 8 January 2025",
+        "url": "https://doi.org/10.1016/j.cell.2024.11.027"
+      }
+    ],
+    "summary": "The bedside lamp has drifted away. Each fold of the quilt lifts a little more water. In sleeping mice, Hauglund and colleagues used light to make arteries contract and relax more frequently on one side of the brain. More tracer from the cerebrospinal fluid reached the dorsal cortex and hippocampus on that side than on the opposite side."
+  },
+  "schema_version": 1,
+  "title": "The Quilt Makes Waves · 被里潮生"
+}
