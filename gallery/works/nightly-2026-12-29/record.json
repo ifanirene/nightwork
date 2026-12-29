@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-12-29",
+  "id": "nightly-2026-12-29",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "517576f9fc9194336fcd89d93c6b9f8454a44f4b37b0e22cfa4386db49de372a",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Herdt et al., Nature Communications, 19 August 2025",
+        "url": "https://doi.org/10.1038/s41467-025-63003-2"
+      }
+    ],
+    "summary": "The light wrinkles under the broom. The dustpan is still empty. In zebrafish larvae, Herdt and colleagues found that increasing the signal protein Apelin throughout the body partly restored vessel growth in the hindbrain choroid plexus of mutants lacking Apelin. In wild-type larvae, the same treatment disrupted vessel development there. Nearby blood-brain barrier vessels appeared unaffected."
+  },
+  "schema_version": 1,
+  "title": "Sweeping Up the Sun · 扫阳光"
+}
