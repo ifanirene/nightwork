@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-12-30",
+  "id": "nightly-2026-12-30",
+  "image": {
+    "file": "artwork.png",
+    "height": 940,
+    "sha256": "c04567549a99a4f99b553f118a98d4c71e65c74724591db83788defbf15efd87",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Sun et al., Journal of Clinical Investigation, 24 March 2026",
+        "url": "https://doi.org/10.1172/JCI200857"
+      }
+    ],
+    "summary": "The doors stand wide open. One apricot has boarded. Two hours after an oil feeding, Sun and colleagues found far fewer fat-carrying particles called chylomicrons inside the intestinal lymphatic vessels of mice lacking GPR182 than in controls. The gaps between cells lining those vessels appeared just as open."
+  },
+  "schema_version": 1,
+  "title": "The Last Tram of Summer · 夏天的末班车"
+}
