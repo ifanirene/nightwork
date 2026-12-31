@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2026-12-31",
+  "id": "nightly-2026-12-31",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "f6a4c713713936b307daa746f6875bf526981da3cbede92e83c90905792791de",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Abbasi-Habashi et al., Journal of Neuroinflammation, 7 April 2026",
+        "url": "https://doi.org/10.1186/s12974-026-03785-4"
+      }
+    ],
+    "summary": "The rink spins past while she ties a lace. In mice after a stroke, researchers filmed a neutrophil briefly blocking a capillary. Red blood cells began moving again when it came free. Mice depleted of neutrophils before the stroke had fewer capillary stalls."
+  },
+  "schema_version": 1,
+  "title": "One Lace Loose · 鞋带松了"
+}
