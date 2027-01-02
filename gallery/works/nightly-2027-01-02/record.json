@@ -1,0 +1,23 @@
+{
+  "ai_generated": true,
+  "date": "2027-01-02",
+  "id": "nightly-2027-01-02",
+  "image": {
+    "file": "artwork.png",
+    "height": 941,
+    "sha256": "2e5cb2c02eaf7ec07cd805b43d4f5af202419739964cd589d0eaa471e44ee6f9",
+    "width": 1672
+  },
+  "kind": "nightly",
+  "research": {
+    "sources": [
+      {
+        "label": "Zhang et al., Nature Communications, 27 January 2021",
+        "url": "https://doi.org/10.1038/s41467-020-20795-9"
+      }
+    ],
+    "summary": "Only the crow saw who went in. In mice, the blood–brain barrier pumped out more rhodamine B during the animals’ active phase than during rest. Zhang and colleagues found no detectable daily rhythm in the RNA levels of Abcb1a, a gene encoding the pump."
+  },
+  "schema_version": 1,
+  "title": "The Only Witness · 唯一的目击者"
+}
